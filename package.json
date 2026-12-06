@@ -36,17 +36,17 @@
     "@octokit/webhooks-examples": "7.6.1",
     "@octokit/webhooks-types": "7.6.1",
     "@types/lodash.template": "4.5.3",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@vercel/ncc": "0.45.0",
     "@vitest/eslint-plugin": "1.6.28",
-    "all-contributors-cli": "7.0.3",
-    "eslint": "10.15.0",
+    "all-contributors-cli": "7.0.4",
+    "eslint": "10.16.0",
     "eslint-config-love": "158.0.0",
     "eslint-plugin-regexp": "3.3.3",
     "husky": "9.1.7",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "volta": {
     "node": "24.22.3",
