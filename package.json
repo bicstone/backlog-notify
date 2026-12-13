@@ -44,7 +44,7 @@
     "eslint-config-love": "158.0.0",
     "eslint-plugin-regexp": "3.3.3",
     "husky": "9.1.7",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
